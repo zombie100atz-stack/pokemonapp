@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PokeApi.NET-v2/PokeApi.NET/PokeApi.NET.csproj" />
+  <Project Path="PokemonApp/PokemonApp.csproj" />
+</Solution>

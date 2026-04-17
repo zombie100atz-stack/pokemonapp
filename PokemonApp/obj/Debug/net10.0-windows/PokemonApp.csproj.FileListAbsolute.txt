@@ -1,0 +1,8 @@
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\StarWarsApp.Form1.resources
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\PokemonApp.csproj.GenerateResource.cache
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\PokemonApp.GeneratedMSBuildEditorConfig.editorconfig
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\PokemonApp.AssemblyInfoInputs.cache
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\PokemonApp.AssemblyInfo.cs
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\PokemonApp.csproj.CoreCompileInputs.cache
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\PokemonApp.csproj.AssemblyReference.cache
+F:\visual studio work\PokemonApp\PokemonApp\obj\Debug\net10.0-windows\PokemonApp.Form1.resources
